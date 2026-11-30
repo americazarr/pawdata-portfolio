@@ -1,6 +1,6 @@
 # PawData — Original source excerpts
 
-These excerpts are drawn from the archived Python Lambda source. They show representative portions of the original business logic rather than new offline demonstrations. Each is an incomplete fragment, not a runnable or deployable handler. The source statements are retained as written; indentation is normalized for readability.
+These excerpts are taken from the original Python Lambda functions developed for PawData. They highlight selected portions of the backend implementation, with original statements preserved and indentation normalized for readability. The excerpts are not standalone deployable handlers.
 
 > **Sensitive data and implementation details omitted for public distribution.** Configuration, private endpoints, access-control internals, database connection and query details, and security-sensitive operational logic are not included.
 
@@ -61,28 +61,29 @@ The archived handler is deprecated; only its generic HTTP status is included.
 
 ### `forgot_password`
 
+Handles the password-recovery request and coordinates delivery of the recovery email. The excerpt shows the completion response.
+
 > Sensitive data and implementation details omitted.
 
 ```python
-raw_body = raw_body.strip()
-# ...
-body = json.loads(raw_body)
-# ...
-body = raw_body
-# ...
+return response(200, {
+    "message": "Reset code generated and sent successfully"
+})
 ```
 
 ### `reset_pass`
 
+Handles password changes after recovery verification. The excerpt shows the original use of bcrypt to hash the replacement password.
+
 > Sensitive data and implementation details omitted.
 
 ```python
-raw_body = raw_body.strip()
+hashed_password = bcrypt.hashpw(
+    new_password.encode("utf-8"),
+    bcrypt.gensalt()
+).decode("utf-8")
 # ...
-body = json.loads(raw_body)
-# ...
-body = raw_body
-# ...
+return response(200, {"message": "Password reset successfully"})
 ```
 
 ### `retrieve_user_profile`
