@@ -13,16 +13,7 @@ I documented 36 API operations, including the methods and expected data, so that
 ## How the backend was organized
 
 
-```mermaid
-flowchart TD
-  A["Android client"] --> G["Amazon API Gateway"]
-  B["iOS client"] --> G
-  C[".NET web client"] --> G
-  G --> L["AWS Lambda · Python 3.11"]
-  L --> D["Amazon RDS · PostgreSQL"]
-  L --> S["Amazon S3 · Photos"]
-  L --> E["Amazon SES · Email"]
-```
+![PawData AWS architecture](architecture.svg)
 
 The main AWS services I used were Lambda for the Python functions, API Gateway for the REST APIs, RDS for PostgreSQL, S3 for images and SES for password recovery emails.
 
