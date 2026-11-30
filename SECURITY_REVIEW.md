@@ -1,4 +1,4 @@
-# PawData — Backend security review
+# PawData — Backend Security Review
 
 During PawData's development, I reviewed the backend for security improvements. Some changes caused integration issues across the Android, iOS and web applications one week before our presentation. I had to reassess the Lambda functions, correct the code and restore API functionality while coordinating with my teammates.
 
