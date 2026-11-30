@@ -17,6 +17,12 @@ I documented 36 API operations, including the methods and expected data, so that
 
 The main AWS services I used were Lambda for the Python functions, API Gateway for the REST APIs, RDS for PostgreSQL, S3 for images and SES for password recovery emails.
 
+## Lambda function map
+
+![PawData Lambda function map](lambda-map.svg)
+
+I grouped the 33 Lambda functions by their responsibilities. The diagram shows the shared AWS services rather than individual function-to-function calls.
+
 ## Features I supported
 
 | Area | Functionality |
