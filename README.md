@@ -43,6 +43,10 @@ This project helped me understand not only how to develop a backend, but also ho
 
 I kept 33 Lambda deployment packages from the project. The 36 documented operations are not the same as the number of Lambda functions, since a function can handle more than one operation and some media uploads use S3 directly. The APIs were tested during the project. See the [API reference](API_REFERENCE.md) for the original testing results.
 
+## Backend security review
+
+I also carried out an AI-assisted offline source review to explore improvements in configuration management, data protection, error handling and logging. See the [security-hardening case study](SECURITY_REVIEW.md).
+
 ## Team
 
 | Platform | Contributor |
