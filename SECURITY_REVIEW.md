@@ -1,8 +1,12 @@
 # PawData — Backend security review
 
-As part of preparing PawData for my portfolio, I carried out an AI-assisted offline review of the 33 archived Python Lambda handlers. The focus was protecting configuration, application data and user privacy.
+During PawData's development, I reviewed the backend for security improvements. Some changes caused integration issues across the Android, iOS and web applications one week before our presentation. I had to reassess the Lambda functions, correct the code and restore API functionality while coordinating with my teammates.
 
-## Review scope
+This experience taught me the importance of balancing security improvements with application stability, regression testing and cross-platform compatibility.
+
+## Portfolio source review
+
+Before publishing the project documentation, the 33 archived Python Lambda handlers were reviewed separately to protect configuration, application data and user privacy.
 
 - Checked Python syntax for all 33 handlers.
 - Separated source files from deployment packages and bundled dependencies.
@@ -27,6 +31,6 @@ Building a working application is only part of backend development. This review 
 
 ## Scope and limitations
 
-This was an offline source review, not a penetration test or production security certification. The roadmap describes proposed improvements, not deployed changes. Live endpoints, credentials, deployment packages and private data remain excluded from this portfolio.
+The portfolio source review was conducted offline and is separate from the troubleshooting performed during the project. It was not a penetration test or production security certification. The roadmap describes proposed improvements, not deployed changes. Live endpoints, credentials, deployment packages and private data remain excluded from this portfolio.
 
 [Back to project overview](README.md)
