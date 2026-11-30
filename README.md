@@ -47,9 +47,13 @@ I kept 33 Lambda deployment packages from the project. The 36 documented operati
 
 I also carried out an AI-assisted offline source review to explore improvements in configuration management, data protection, error handling and logging. See the [security-hardening case study](SECURITY_REVIEW.md).
 
-## Python code example
+## Original Lambda source excerpts
 
-The [offline pet records demo](examples/pet_records_demo.py) is an AI-assisted portfolio exercise using fictional data and an in-memory SQLite database. It illustrates parameterized queries, input validation, JSON responses and privacy-conscious error handling. It is not original deployed Lambda code. The [five unit tests](examples/test_pet_records_demo.py) passed locally.
+The [original source excerpts](ORIGINAL_SOURCE_EXCERPTS.md) show portions of 32 archived Lambda handlers, organized by the same six feature groups as the diagram. Sensitive configuration and security-sensitive implementation sections are omitted. These are original source fragments rather than complete deployable handlers. One archived function is not included.
+
+## Supplemental Python demonstrations
+
+The [offline pet records demo](examples/pet_records_demo.py) is an AI-assisted portfolio exercise using fictional data and an in-memory SQLite database. It illustrates parameterized queries, input validation, JSON responses and privacy-conscious error handling. These supplementary demonstrations are separate from the original project source. The [five unit tests](examples/test_pet_records_demo.py) passed locally.
 
 To run the demo and tests from the repository root:
 
