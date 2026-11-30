@@ -45,7 +45,7 @@ I kept 33 Lambda deployment packages from the project. The 36 documented operati
 
 ## Backend security review
 
-I also carried out an AI-assisted offline source review to explore improvements in configuration management, data protection, error handling and logging. See the [security-hardening case study](SECURITY_REVIEW.md).
+One week before our presentation, backend security changes caused integration issues across the client applications. I reviewed and corrected the Lambda functions, restored API functionality and coordinated with my teammates. See the [backend security and troubleshooting case study](SECURITY_REVIEW.md) for the experience and subsequent portfolio source review.
 
 ## Original Lambda source excerpts
 
