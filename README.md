@@ -59,6 +59,21 @@ python pet_records_demo.py
 python -m unittest -v
 ```
 
+### Examples by feature group
+
+The [feature examples](examples/feature_examples.py) contain two illustrative Python operations for each of the six categories in the Lambda diagram. These AI-assisted demonstrations are simplified, offline adaptations of the project features, not the original deployed handlers. They use fictional data only.
+
+| Group | Examples |
+|---|---|
+| Accounts and profiles | Sample profile creation and retrieval (no real authentication) |
+| Pets and reference data | Pet retrieval and species/breed reference data |
+| Health records | Record creation and retrieval |
+| Community | Sample events and message storage |
+| Notifications | Reminder creation and retrieval |
+| Contact and application data | Contact categories and sample app metadata |
+
+The [feature test suite](examples/test_feature_examples.py) includes seven passing local tests covering all six groups and generic error handling. Run `python feature_examples.py` from `examples`, or run both test suites with `python -m unittest -v`. No AWS credentials, real records or live infrastructure are needed.
+
 ## Team
 
 | Platform | Contributor |
