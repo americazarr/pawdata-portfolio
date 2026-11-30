@@ -1,6 +1,6 @@
 # PawData — API operations
 
-During the project I documented the operations my teammates needed for their Android, iOS and web features. This reference summarizes the 36 entries in our original Android integration status report. The methods and status below reflect that report, not a new test of the restored application.
+During the project I documented the operations my teammates needed for their Android, iOS and web features. This reference summarizes the 36 entries in our original Android integration status report. The methods and status below reflect our original project testing.
 
 **36 operations documented; 35 marked tested and working; password reset marked tested.**
 
@@ -74,6 +74,5 @@ During the project I documented the operations my teammates needed for their And
 
 - I archived 33 Lambda deployment packages. The count of API operations is different from the count of functions because some functions handle multiple operations and photo uploads can use S3 directly.
 - This is a historical portfolio reference, not a live API specification. URLs, request payloads, credentials and original test data are excluded.
-- The restored environment has not been revalidated end-to-end.
 
 [Back to the project overview](README.md)
