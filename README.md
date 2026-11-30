@@ -1,8 +1,8 @@
 # PawData — My work on the AWS backend
 
-**Acsenda School of Management | January–March 2026**
+**AWS backend developer and project leader | January–March 2026**
 
-I worked on PawData as part of a four-person team during my Management Information Systems program. We developed an application for pet owners to keep track of their pets' health records, appointments and daily care. Each of us was responsible for a different part of the application. I was responsible for the AWS backend and also led the project.
+I worked on PawData as part of a four-person development team. We developed an application for pet owners to keep track of their pets' health records, appointments and daily care. Each of us was responsible for a different part of the application. I was responsible for the AWS backend and also led the project.
 
 ## What I worked on
 
@@ -59,4 +59,4 @@ I kept 33 Lambda deployment packages from the project. The 36 documented operati
 
 ## About this repository
 
-I created this repository to document my part of the academic project. It does not contain live endpoints, credentials, private data or the original team deployment packages.
+I created this repository to document my contribution to the project. It does not contain live endpoints, credentials, private data or the original team deployment packages.
